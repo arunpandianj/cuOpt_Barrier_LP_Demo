@@ -32,7 +32,7 @@ To run this demo, you’ll need:
 
 ## Notebook Included
 
-**File:** `cuOpt_Barrier_LP_Simplified.ipynb`  
+**File:** `cuOpt_Barrier_LP_Demo.ipynb`  
 
 This notebook includes:
 - Step-by-step installation of cuOpt  
@@ -68,5 +68,6 @@ I tested the solver on both:
 
 * **Offline NVIDIA GPU system**
 * **Google Colab GPU**
+
 
 The GPU-accelerated Barrier method achieved **significantly faster optimization performance** compared to traditional CPU-based solvers.
